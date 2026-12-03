@@ -16,7 +16,9 @@
 
 [![Farmer Assistant AI — AI-assisted utility designed to support farmers and practical agriculture workflows.](./assets/projects-v5/farmer.svg?v=5)](https://github.com/Somujavooru/farmer-assistant-ai)
 
-[![AI-Assisted Smart Pharmacy Management System — Smart pharmacy platform integrating management workflows and AI assistance.](./assets/projects-v5/pharmacy.svg?v=5)](https://github.com/Somujavooru/AI-Assisted-Smart-Pharmacy-Management-System)
+[![Automatic Plant Watering System — IoT-based plant watering project.](./assets/projects-v5/watering.svg?v=6)](https://github.com/Somujavooru/automatic-plant-watering-system)
+
+![Freelance and collaboration — embedded and IoT, web applications, AI and automation. Selected case study: AI-assisted pharmacy management with inventory, billing and customer insights. Private source code.](./assets/freelance-v6.svg?v=6)
 
 ![ID](./assets/id-dashboard-v3.svg?v=3)
 
