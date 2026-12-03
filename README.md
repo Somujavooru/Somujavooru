@@ -4,17 +4,19 @@
 
 ![Stack](./assets/stack-v3.svg?v=3)
 
-## 🚀 Featured Projects
+![Selected work — Featured Projects](./assets/projects-v5/banner.svg?v=5)
 
-| Project | Description | Link |
-|---|---|---|
-| AI-Based Solar Agriculture Robot | Multipurpose smart agriculture robot with grass cutting, seed sowing, spraying, obstacle detection and AI-based plant detection. | [Repository](https://github.com/Somujavooru/Solar-Based-Agriculture-Robot) |
-| ESP32 OTA | OTA firmware update workflow using ESP32 and GitHub-hosted binaries. | [Repository](https://github.com/Somujavooru/esp32-ota) |
-| ESP32-CAM Face Recognition | Face recognition and TFT display based project using ESP32-CAM. | [Repository](https://github.com/Somujavooru/ESP32-CAM-face-recognition-and-TFT-display-project) |
-| AI-Powered Skill Assessment Agent | AI-based system to assess skills and provide structured insights. | [Repository](https://github.com/Somujavooru/AI-Powered-Skill-Assessment-Agent) |
-| Farmer Assistant AI | Project focused on farmer support and AI-assisted utility. | [Repository](https://github.com/Somujavooru/farmer-assistant-ai) |
-| AI-Assisted Smart Pharmacy Management System | Smart pharmacy platform integrating management and AI assistance. | [Repository](https://github.com/Somujavooru/AI-Assisted-Smart-Pharmacy-Management-System) |
+[![AI-Based Solar Agriculture Robot — Multipurpose robot for grass cutting, seed sowing, spraying, obstacle detection and AI-based plant detection.](./assets/projects-v5/agriculture.svg?v=5)](https://github.com/Somujavooru/Solar-Based-Agriculture-Robot)
 
+[![ESP32 OTA Firmware Updates — Over-the-air firmware update workflow using ESP32 and GitHub-hosted firmware binaries.](./assets/projects-v5/ota.svg?v=5)](https://github.com/Somujavooru/esp32-ota)
+
+[![ESP32-CAM Face Recognition — Camera-based face recognition integrated with a TFT display using ESP32-CAM.](./assets/projects-v5/vision.svg?v=5)](https://github.com/Somujavooru/ESP32-CAM-face-recognition-and-TFT-display-project)
+
+[![AI-Powered Skill Assessment Agent — AI-based skill assessment with structured insights for evaluating skills.](./assets/projects-v5/skill.svg?v=5)](https://github.com/Somujavooru/AI-Powered-Skill-Assessment-Agent)
+
+[![Farmer Assistant AI — AI-assisted utility designed to support farmers and practical agriculture workflows.](./assets/projects-v5/farmer.svg?v=5)](https://github.com/Somujavooru/farmer-assistant-ai)
+
+[![AI-Assisted Smart Pharmacy Management System — Smart pharmacy platform integrating management workflows and AI assistance.](./assets/projects-v5/pharmacy.svg?v=5)](https://github.com/Somujavooru/AI-Assisted-Smart-Pharmacy-Management-System)
 
 ![ID](./assets/id-dashboard-v3.svg?v=3)
 
