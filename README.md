@@ -1,14 +1,8 @@
-# Hi there, I'm Somashekhar Javooru 👋
+![Intro](./assets/hero-v3.svg?v=3)
 
-![Intro](./assets/hero.svg?v=2)
+![About](./assets/about-life-v3.svg?v=3)
 
-![About](./assets/about-life.svg?v=2)
-
-![Stack](./assets/stack.svg?v=2)
-
-![ID](./assets/id-dashboard.svg?v=2)
-
-![Connect](./assets/connect.svg?v=2)
+![Stack](./assets/stack-v3.svg?v=3)
 
 ## 🚀 Featured Projects
 
@@ -21,14 +15,12 @@
 | Farmer Assistant AI | Project focused on farmer support and AI-assisted utility. | [Repository](https://github.com/Somujavooru/farmer-assistant-ai) |
 | AI-Assisted Smart Pharmacy Management System | Smart pharmacy platform integrating management and AI assistance. | [Repository](https://github.com/Somujavooru/AI-Assisted-Smart-Pharmacy-Management-System) |
 
-## 🧠 About Me
-- Firmware Engineer Intern at **Dextris Infoservices Pvt Ltd**, Bengaluru
-- BE in **Electronics & Communication Engineering** at **BIET Davanagere (VTU)**
-- Interested in **Embedded Systems, RTOS, Embedded Linux, Device Drivers, MCU Software and Edge AI**
-- Hands-on with **ESP32, LPC1768, STM32F103, FreeRTOS, Linux, MQTT, Firebase, Git, GDB, Keil and VS Code**
-- Building practical systems that connect **hardware, software and intelligence**
 
-## 🌐 Links
+![ID](./assets/id-dashboard-v3.svg?v=3)
+
+![Connect](./assets/connect-v3.svg?v=3)
+
+### Connect with me
 - GitHub: [github.com/Somujavooru](https://github.com/Somujavooru)
 - Portfolio: [somashekhar-portfolio.somashekharjavooru.workers.dev](https://somashekhar-portfolio.somashekharjavooru.workers.dev)
 
