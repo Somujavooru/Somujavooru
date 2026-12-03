@@ -18,7 +18,11 @@
 
 ![ID](./assets/id-dashboard-v3.svg?v=3)
 
-![Connect](./assets/connect-v3.svg?v=3)
+![Let's connect — firmware, RTOS, embedded Linux and edge AI](./assets/connect-v4.svg?v=4)
+
+[![Open my GitHub profile](./assets/connect-github-v4.svg?v=4)](https://github.com/Somujavooru)
+
+[![Open my portfolio website](./assets/connect-portfolio-v4.svg?v=4)](https://somashekhar-portfolio.somashekharjavooru.workers.dev)
 
 ### Connect with me
 - GitHub: [github.com/Somujavooru](https://github.com/Somujavooru)
