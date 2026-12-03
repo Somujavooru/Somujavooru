@@ -22,7 +22,3 @@
 
 [![Open my portfolio website](./assets/connect-portfolio-v4.svg?v=4)](https://somashekhar-portfolio.somashekharjavooru.workers.dev)
 
-### Connect with me
-- GitHub: [github.com/Somujavooru](https://github.com/Somujavooru)
-- Portfolio: [somashekhar-portfolio.somashekharjavooru.workers.dev](https://somashekhar-portfolio.somashekharjavooru.workers.dev)
-
