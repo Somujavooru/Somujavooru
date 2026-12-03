@@ -2,7 +2,7 @@
 
 ![About](./assets/about-life-v3.svg?v=3)
 
-![Stack](./assets/stack-v3.svg?v=3)
+![Stack](./assets/stack-v3.svg?v=8)
 
 ![Featured Projects — Project, Description, Link](./assets/projects-v7/header.svg?v=7)  
 [![AI-Based Solar Agriculture Robot — Multipurpose robot for grass cutting, seed sowing, spraying, obstacle detection and AI-based plant detection. — Repository](./assets/projects-v7/agriculture.svg?v=7)](https://github.com/Somujavooru/Solar-Based-Agriculture-Robot)  
